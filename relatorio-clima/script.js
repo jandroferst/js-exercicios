@@ -6,7 +6,7 @@ let soma = 0;
 let quantidadeDias = 0;
 let maiorTemperatura = 0;
 
-for (let i = 0; i < 7; i++) {
+for (let i = 0; i < temperaturas.length; i++) {
 soma = soma + temperaturas[i];
 
 if(temperaturas[i] > 30) {
@@ -17,7 +17,7 @@ maiorTemperatura = temperaturas[i];
 }
 }
 
-media = soma / 7
+media = soma / temperaturas.length
 
       alert(
         `Relatório da semana
